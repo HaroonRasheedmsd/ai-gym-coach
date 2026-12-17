@@ -1,0 +1,33 @@
+# Secrets & local configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Virtual environments & IDE
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets & local SQLite database
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Large binaries, models, videos, figures, and deliverables (code-only push)
+models/
+ml_models/*.task
+static/demos/
+deliverables/
+reports/
+*.joblib
+*.task
+*.mp4
+*.csv
+*.docx
+*.pptx
+*.pdf
+*.png

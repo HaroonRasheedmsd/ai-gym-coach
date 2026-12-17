@@ -1,0 +1,12 @@
+streamlit==1.54.0
+mediapipe==0.10.14
+opencv-python-headless==4.10.0.84
+numpy>=1.26.0
+pandas==2.2.3
+scikit-learn>=1.5.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+joblib>=1.4.0
+requests>=2.31.0
+gtts==2.5.3
+python-dotenv==1.2.2
